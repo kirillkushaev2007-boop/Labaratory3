@@ -30,7 +30,7 @@
     -HashMap~Address, Integer~ repeatingAddresses
     -HashMap~String, HashMap&lt;Integer, Integer&gt;~ repeatingFloors
     
-    +HashMap~String, Integer~ getRepeatingAddresses()
+    +HashMap~Address, Integer~ getRepeatingAddresses()
     +HashMap~String, HashMap&lt;Integer, Integer&gt;~ getRepeatingFloors()
   }
 
