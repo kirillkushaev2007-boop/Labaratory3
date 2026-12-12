@@ -28,7 +28,7 @@
   %% Класс для ответа на вопросы по лабе (связан с анализом файла)
   class DataAnalyzer{
     -HashMap~Address, Integer~ repeatingAddresses
-    -HashMap~String, HashMap~Integer, Integer~~ repeatingFloors
+    -HashMap~String, HashMap ~Integer, Integer~ ~ repeatingFloors
     
     + HashMap~String, Integer~ getRepeatingAddresses()
     %% Возвращает данные в формате строка-число повторений
