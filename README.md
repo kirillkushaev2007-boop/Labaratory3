@@ -37,7 +37,7 @@
   
   %% Выводит требуемые данные по файлу
   class ResultPrinter{
-    +void printRepeatingAddresses(HashMap~String, Integer~)
+    +void printRepeatingAddresses(HashMap~Address, Integer~)
     +void printRepeatingFloors(HashMap~String, HashMap~Integer, Integer~~)
   }
 
