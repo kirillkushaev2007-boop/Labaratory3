@@ -28,12 +28,10 @@
   %% Класс для ответа на вопросы по лабе (связан с анализом файла)
   class DataAnalyzer{
     -HashMap~Address, Integer~ repeatingAddresses
-    -HashMap~String, HashMap ~Integer, Integer~ ~ repeatingFloors
+    -HashMap~String, HashMap~Integer, Integer~ ~ repeatingFloors
     
-    + HashMap~String, Integer~ getRepeatingAddresses()
-    %% Возвращает данные в формате строка-число повторений
-    + HashMap~String, HashMap~Integer, Integer~~ getRepeatingFloors()
-    %% Возвращает данные в формате Номер этажа - количество повторений
+    +HashMap~String, Integer~ getRepeatingAddresses()
+    +HashMap~String, HashMap~Integer, Integer~ ~ getRepeatingFloors()
   }
   
   %% Выводит требуемые данные по файлу
